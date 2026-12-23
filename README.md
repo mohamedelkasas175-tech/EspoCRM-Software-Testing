@@ -25,6 +25,21 @@ I coordinated the six-member testing team and owned the Accounts functional-test
 
 The four reported defects came from other members' modules; they are **team findings**, not defects I personally discovered.
 
+## Team Contributions
+
+The Test Titans Team divided the functional test suite across six EspoCRM modules. The table records each member’s assigned scope in Jira and Zephyr. The results are cycle totals; they do not represent GitHub commit authorship.
+
+| Team member | Assigned module | Zephyr cycle | Test cases | Final pass / fail |
+|---|---|---|---:|---:|
+| Mohamed Alaa Elkasas (M1, team leader) | Accounts | KAN-R2 | 36 | 36 / 0 |
+| Seif Aldeen Mohamed (M2) | Contacts | KAN-R1 | 36 | 36 / 0 |
+| Mohamed Alaa Amer (M3) | Leads | KAN-R3 | 36 | 34 / 2 |
+| Youssef Ibrahim (M4) | Opportunities | KAN-R4 | 36 | 35 / 1 |
+| Molham Ahmed (M5) | Tasks | KAN-R5 | 36 | 35 / 1 |
+| Hussein Assem Elmansi (M6) | Cases | KAN-R6 | 36 | 36 / 0 |
+
+See the [testing workflow](docs/testing-workflow.md) for how the team organized the work and the [execution summary](execution.csv) for the recorded cycle results.
+
 ## Final results · 19 December 2026
 
 | Execution | Passed | Failed | Pass rate |
