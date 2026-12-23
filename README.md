@@ -6,6 +6,25 @@
 
 [Explore 216 test cases](test-cases.csv) · [Trace requirements](traceability.csv) · [Review four findings](defects.csv)
 
+## Team leadership & individual contribution
+
+**Mohamed Alaa Elkasas — Team Leader | M1 · Accounts**
+
+I coordinated the six-member testing team and owned the Accounts functional-testing cycle (KAN-R2). My responsibilities included:
+
+- Planning the manual testing workload and allocating 36 cases per member across six CRM modules.
+- Designing and executing the Accounts test cases (TC001–TC036), including positive, negative and boundary scenarios.
+- Coordinating Jira work items, Zephyr test case organization, approvals, test cycles and execution tracking.
+- Monitoring completion, consolidating findings logged by the team, and preparing the final testing documentation and closure report.
+
+| My module | Assigned | Executed | Passed | Failed |
+|---|---:|---:|---:|---:|
+| Accounts (M1) | 36 | 36 | 36 | 0 |
+
+![Zephyr Accounts test cycle with test cases assigned to Mohamed Elkasas](evidence/03-accounts-assignment.webp)
+
+The four reported defects came from other members' modules; they are **team findings**, not defects I personally discovered.
+
 ## Final results · 19 December 2026
 
 | Execution | Passed | Failed | Pass rate |
@@ -39,6 +58,43 @@ flowchart TD
     F --> G["KAN-55 · Review silent date correction"]
 ```
 
+## Jira & Zephyr · Evidence gallery
+
+Authentic workspace screenshots supplied by the team leader, captured after project completion. Click each image or linked filename for the full-resolution view.
+
+### Test cycle completion
+
+![Six completed test cycles in Zephyr showing 100% execution](evidence/01-test-cycles.webp)
+
+### Test execution in practice
+
+![Zephyr Test Player showing 36 passed Accounts cases and the actual result for TC001](evidence/04-test-player-pass.webp)
+
+<details>
+<summary>Approved test case library · 216 cases</summary>
+
+![Approved Accounts cases and six test case folders, each containing 36 cases](evidence/02-test-case-library.webp)
+
+</details>
+
+<details>
+<summary>Jira defect register · four findings</summary>
+
+![Four Jira bugs, all medium priority and To Do](evidence/05-defect-register.webp)
+
+</details>
+
+<details>
+<summary>Detailed defect report · KAN-55</summary>
+
+[Open the original-size detailed report](evidence/06-defect-detail.webp)
+
+![KAN-55 Jira defect report with reproduction steps and linked work items](evidence/06-defect-detail.webp)
+
+</details>
+
+[Evidence index](evidence/README.md) · [Detailed defect reports](docs/bug-reports.md) · [Testing workflow](docs/testing-workflow.md)
+
 ## Explore the evidence
 
 | Artifact | What to inspect |
@@ -51,8 +107,6 @@ flowchart TD
 
 ### Method and attribution
 
-Mohamed Alaa Elkasas led the six-member team, covered Accounts (M1) and prepared the final team report. Each member owned 36 manual cases in one module.
-
 The design tables come from the team workbook. The final results use the last execution per case from the team closure report and Zephyr summary, excluding earlier retests. We reconstructed the case-level outcomes from the four named failures and the completed cycle totals, then reconciled all six modules against the summary. The original planning sheet still showed “Not Run” before execution.
 
-The pass rate describes this test suite on the demo environment. It does not measure product-wide coverage. Personal identifiers from student records, account screenshots and internal workspace links are excluded.
+The pass rate describes this test suite on the demo environment. It does not measure product-wide coverage. Student IDs, other members' account names and profile images, and internal workspace links are excluded. The public evidence retains the team leader's display name to demonstrate his assignment; the two defect screenshots have privacy redactions. No test was rerun for this portfolio update.
