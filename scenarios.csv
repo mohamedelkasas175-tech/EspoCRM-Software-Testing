@@ -1,0 +1,73 @@
+ID,Req,Story,Member,Module,Scenario
+S001,R01,US01,M1,Accounts,Save valid names and international text
+S002,R01,US01,M1,Accounts,Prevent blank entries and discard drafts
+S003,R02,US02,M1,Accounts,Find full and partial names
+S004,R02,US02,M1,Accounts,Recover from empty results and distinguish similar names
+S005,R03,US03,M1,Accounts,"Verify rename, validation and rollback"
+S006,R03,US03,M1,Accounts,Manage descriptions independently of names
+S007,R04,US04,M1,Accounts,Validate email formats
+S008,R04,US04,M1,Accounts,Manage primary and alternate email
+S009,R05,US05,M1,Accounts,Store billing details
+S010,R05,US05,M1,Accounts,Isolate shipping edits
+S011,R06,US06,M1,Accounts,Maintain the website
+S012,R06,US06,M1,Accounts,Check classification fields
+S013,R07,US07,M2,Contacts,Save valid names and international text
+S014,R07,US07,M2,Contacts,Prevent blank entries and discard drafts
+S015,R08,US08,M2,Contacts,Find full and partial names
+S016,R08,US08,M2,Contacts,Recover from empty results and distinguish similar names
+S017,R09,US09,M2,Contacts,"Verify rename, validation and rollback"
+S018,R09,US09,M2,Contacts,Manage descriptions independently of names
+S019,R10,US10,M2,Contacts,Validate email formats
+S020,R10,US10,M2,Contacts,Manage primary and alternate email
+S021,R11,US11,M2,Contacts,Check name components
+S022,R11,US11,M2,Contacts,Store address components
+S023,R12,US12,M2,Contacts,Manage account links
+S024,R12,US12,M2,Contacts,Check calendar boundaries
+S025,R13,US13,M3,Leads,Save valid names and international text
+S026,R13,US13,M3,Leads,Prevent blank entries and discard drafts
+S027,R14,US14,M3,Leads,Find full and partial names
+S028,R14,US14,M3,Leads,Recover from empty results and distinguish similar names
+S029,R15,US15,M3,Leads,"Verify rename, validation and rollback"
+S030,R15,US15,M3,Leads,Manage descriptions independently of names
+S031,R16,US16,M3,Leads,Validate email formats
+S032,R16,US16,M3,Leads,Manage primary and alternate email
+S033,R17,US17,M3,Leads,Check name components
+S034,R17,US17,M3,Leads,Store address components
+S035,R18,US18,M3,Leads,Qualify the lead
+S036,R18,US18,M3,Leads,Estimate a potential sale
+S037,R19,US19,M4,Opportunities,Save valid names and international text
+S038,R19,US19,M4,Opportunities,Prevent blank entries and discard drafts
+S039,R20,US20,M4,Opportunities,Find full and partial names
+S040,R20,US20,M4,Opportunities,Recover from empty results and distinguish similar names
+S041,R21,US21,M4,Opportunities,"Verify rename, validation and rollback"
+S042,R21,US21,M4,Opportunities,Manage descriptions independently of names
+S043,R22,US22,M4,Opportunities,Check monetary inputs
+S044,R22,US22,M4,Opportunities,Validate close date and currency
+S045,R23,US23,M4,Opportunities,Change pipeline stage
+S046,R23,US23,M4,Opportunities,Check probability limits
+S047,R24,US24,M4,Opportunities,Manage buying account
+S048,R24,US24,M4,Opportunities,Manage contact links
+S049,R25,US25,M5,Tasks,Save valid names and international text
+S050,R25,US25,M5,Tasks,Prevent blank entries and discard drafts
+S051,R26,US26,M5,Tasks,Find full and partial names
+S052,R26,US26,M5,Tasks,Recover from empty results and distinguish similar names
+S053,R27,US27,M5,Tasks,"Verify rename, validation and rollback"
+S054,R27,US27,M5,Tasks,Manage descriptions independently of names
+S055,R28,US28,M5,Tasks,Check assignment rules
+S056,R28,US28,M5,Tasks,Move tasks between states
+S057,R29,US29,M5,Tasks,Schedule valid intervals
+S058,R29,US29,M5,Tasks,Check date validation and optional dates
+S059,R30,US30,M5,Tasks,Change urgency
+S060,R30,US30,M5,Tasks,Manage parent account
+S061,R31,US31,M6,Cases,Save valid names and international text
+S062,R31,US31,M6,Cases,Prevent blank entries and discard drafts
+S063,R32,US32,M6,Cases,Find full and partial names
+S064,R32,US32,M6,Cases,Recover from empty results and distinguish similar names
+S065,R33,US33,M6,Cases,"Verify rename, validation and rollback"
+S066,R33,US33,M6,Cases,Manage descriptions independently of names
+S067,R34,US34,M6,Cases,Manage ticket lifecycle
+S068,R34,US34,M6,Cases,Escalate ticket priority
+S069,R35,US35,M6,Cases,Classify support work
+S070,R35,US35,M6,Cases,Check flag and local file controls
+S071,R36,US36,M6,Cases,Manage customer account
+S072,R36,US36,M6,Cases,Manage requester links

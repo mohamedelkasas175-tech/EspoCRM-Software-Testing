@@ -1,0 +1,5 @@
+Jira,Case,Input,Steps,Expected,Observed and notes,Status at closure
+KAN-80,TC099,"First Name=QAM3099, Last Name=empty",Enter only First Name and save. Confirm the configured required component.,"Provisional rule: Last Name is required. If first name alone works, review the rule before filing a defect.",A lead was saved with a first name alone. Confirm the configured last-name requirement before changing validation.,To Do
+KAN-40,TC107,Opportunity Amount=ten,Enter the invalid value and attempt Save. Inspect the field.,Opportunity Amount cannot be saved with this input. The field indicates the problem.,Opportunity Amount rejected text without explaining why.,To Do
+KAN-55,TC131,Close Date=31 Apr 2028,Enter the invalid value and attempt Save. Inspect the field.,Close Date cannot be saved with this input. The field indicates the problem.,Close Date changed 31 April 2028 to 1 May without warning.,To Do
+KAN-78,TC173,Due=30 Feb 2028,Enter the invalid value and attempt Save. Inspect the field.,Date Due cannot be saved with this input. The field indicates the problem.,Due Date changed 30 February 2028 to 1 March without warning.,To Do

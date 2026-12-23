@@ -1,0 +1,37 @@
+ID,Req,Member,Story,Acceptance criteria,Jira key
+US01,R01,M1,"As a account manager, I want to create named records in Accounts so that I can identify new entries.","Save a valid name, reject blank names and discard cancelled drafts.",KAN-5
+US02,R02,M1,"As a account manager, I want to find the right entry in Accounts so that I can distinguish similar records.","List search returns matches, excludes nonmatches and can be reset.",KAN-7
+US03,R03,M1,"As a account manager, I want to revise stored information in Accounts so that other users see accurate details.","Persist valid edits, preserve identity and discard cancelled changes.",KAN-9
+US04,R04,M1,"As a account manager, I want to maintain email addresses in Accounts so that follow-up reaches the intended address.","Accept formatted email, flag malformed addresses and retain the selected primary email.",KAN-11
+US05,R05,M1,"As a account manager, I want to separate billing from shipping in Accounts so that deliveries go to the intended location.",Store billing and shipping components separately and retain postal codes as text.,KAN-13
+US06,R06,M1,"As a account manager, I want to classify organizations and store web links in Accounts so that I can segment customers and revisit their sites.",Retain website paths and independently editable type and industry.,KAN-15
+US07,R07,M2,"As a contact coordinator, I want to create named records in Contacts so that I can identify new entries.","Save a valid name, reject blank names and discard cancelled drafts.",KAN-17
+US08,R08,M2,"As a contact coordinator, I want to find the right entry in Contacts so that I can distinguish similar records.","List search returns matches, excludes nonmatches and can be reset.",KAN-19
+US09,R09,M2,"As a contact coordinator, I want to revise stored information in Contacts so that other users see accurate details.","Persist valid edits, preserve identity and discard cancelled changes.",KAN-21
+US10,R10,M2,"As a contact coordinator, I want to maintain email addresses in Contacts so that follow-up reaches the intended address.","Accept formatted email, flag malformed addresses and retain the selected primary email.",KAN-23
+US11,R11,M2,"As a contact coordinator, I want to record personal details in Contacts so that I can distinguish people with similar names.",Keep name components separate and persist address fields.,KAN-25
+US12,R12,M2,"As a contact coordinator, I want to link companies and record birthdays in Contacts so that I can maintain contact context.",Allow account reassignment and retain valid calendar birthdays only.,KAN-27
+US13,R13,M3,"As a sales representative, I want to create named records in Leads so that I can identify new entries.","Save a valid name, reject blank names and discard cancelled drafts.",KAN-29
+US14,R14,M3,"As a sales representative, I want to find the right entry in Leads so that I can distinguish similar records.","List search returns matches, excludes nonmatches and can be reset.",KAN-31
+US15,R15,M3,"As a sales representative, I want to revise stored information in Leads so that other users see accurate details.","Persist valid edits, preserve identity and discard cancelled changes.",KAN-33
+US16,R16,M3,"As a sales representative, I want to maintain email addresses in Leads so that follow-up reaches the intended address.","Accept formatted email, flag malformed addresses and retain the selected primary email.",KAN-35
+US17,R17,M3,"As a sales representative, I want to record personal details in Leads so that I can distinguish people with similar names.",Keep name components separate and persist address fields.,KAN-37
+US18,R18,M3,"As a sales representative, I want to qualify a prospect in Leads so that sales can estimate and prioritize deals.","Retain source, status, role and business details and reject nonnumeric estimates.",KAN-39
+US19,R19,M4,"As a sales manager, I want to create named records in Opportunities so that I can identify new entries.","Save a valid name, reject blank names and discard cancelled drafts.",KAN-44
+US20,R20,M4,"As a sales manager, I want to find the right entry in Opportunities so that I can distinguish similar records.","List search returns matches, excludes nonmatches and can be reset.",KAN-46
+US21,R21,M4,"As a sales manager, I want to revise stored information in Opportunities so that other users see accurate details.","Persist valid edits, preserve identity and discard cancelled changes.",KAN-48
+US22,R22,M4,"As a sales manager, I want to record deal value and timing in Opportunities so that forecasts use complete deals.",Require a numeric amount and valid close date and preserve currency.,KAN-50
+US23,R23,M4,"As a sales manager, I want to track sales progress in Opportunities so that I can estimate the chance of closing.",Retain stage transitions and restrict probability to 0 through 100 percent.,KAN-52
+US24,R24,M4,"As a sales manager, I want to associate buyers with deals in Opportunities so that I can find the organization and contact.",Allow separate links to an account and a contact.,KAN-54
+US25,R25,M5,"As a task owner, I want to create named records in Tasks so that I can identify new entries.","Save a valid name, reject blank names and discard cancelled drafts.",KAN-42
+US26,R26,M5,"As a task owner, I want to find the right entry in Tasks so that I can distinguish similar records.","List search returns matches, excludes nonmatches and can be reset.",KAN-57
+US27,R27,M5,"As a task owner, I want to revise stored information in Tasks so that other users see accurate details.","Persist valid edits, preserve identity and discard cancelled changes.",KAN-59
+US28,R28,M5,"As a task owner, I want to assign and progress tasks in Tasks so that the owner can track work.",Require an assigned user and persist status changes.,KAN-61
+US29,R29,M5,"As a task owner, I want to schedule task dates in Tasks so that I can plan work in order.",Keep valid schedules and prevent impossible dates or reversed intervals.,KAN-63
+US30,R30,M5,"As a task owner, I want to prioritize tasks by parent in Tasks so that work can be traced to a customer.",Persist task priority separately from the parent link.,KAN-65
+US31,R31,M6,"As a support agent, I want to create named records in Cases so that I can identify new entries.","Save a valid name, reject blank names and discard cancelled drafts.",KAN-67
+US32,R32,M6,"As a support agent, I want to find the right entry in Cases so that I can distinguish similar records.","List search returns matches, excludes nonmatches and can be reset.",KAN-69
+US33,R33,M6,"As a support agent, I want to revise stored information in Cases so that other users see accurate details.","Persist valid edits, preserve identity and discard cancelled changes.",KAN-71
+US34,R34,M6,"As a support agent, I want to triage requests in Cases so that the team can identify urgent tickets.",Store status and priority independently.,KAN-73
+US35,R35,M6,"As a support agent, I want to classify and describe tickets in Cases so that support staff can reproduce issues.","Retain case type, portal flag and attachment changes.",KAN-75
+US36,R36,M6,"As a support agent, I want to identify the requester in Cases so that agents can follow up with the correct customer.",Allow independent account and contact links on support cases.,KAN-77

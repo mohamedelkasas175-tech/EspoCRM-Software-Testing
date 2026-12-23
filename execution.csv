@@ -1,0 +1,8 @@
+Member,Module,Cycle,Planned,Passed,Failed,Blocked,Not Executed,Completed,Pass Rate
+M1,Accounts,KAN-R2,36,36,0,0,0,36,100.00%
+M2,Contacts,KAN-R1,36,36,0,0,0,36,100.00%
+M3,Leads,KAN-R3,36,34,2,0,0,36,94.44%
+M4,Opportunities,KAN-R4,36,35,1,0,0,36,97.22%
+M5,Tasks,KAN-R5,36,35,1,0,0,36,97.22%
+M6,Cases,KAN-R6,36,36,0,0,0,36,100.00%
+TOTAL,All modules,KAN-P1,216,212,4,0,0,216,98.15%

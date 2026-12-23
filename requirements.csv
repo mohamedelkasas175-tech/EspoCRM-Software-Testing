@@ -1,0 +1,37 @@
+ID,Member,Module,Basis,Requirement,Reason,Jira key
+R01,M1,Accounts,Inferred,"Save a valid name, reject blank names and discard cancelled drafts.",Name is marked required. Trimming and accepted characters need confirmation.,KAN-4
+R02,M1,Accounts,Inferred,"List search returns matches, excludes nonmatches and can be reset.",The module offers a searchable record list. Confirm prefix behavior.,KAN-6
+R03,M1,Accounts,Inferred,"Persist valid edits, preserve identity and discard cancelled changes.",Edit and Description support updating an existing record.,KAN-8
+R04,M1,Accounts,Inferred,"Accept formatted email, flag malformed addresses and retain the selected primary email.",Email offers multiple rows and a primary star.,KAN-10
+R05,M1,Accounts,Inferred,Store billing and shipping components separately and retain postal codes as text.,Distinct Billing and Shipping Address groups are visible.,KAN-12
+R06,M1,Accounts,Inferred,Retain website paths and independently editable type and industry.,"Website, Type and Industry appear on the form.",KAN-14
+R07,M2,Contacts,Inferred,"Save a valid name, reject blank names and discard cancelled drafts.",Name is marked required. Trimming and accepted characters need confirmation.,KAN-16
+R08,M2,Contacts,Inferred,"List search returns matches, excludes nonmatches and can be reset.",The module offers a searchable record list. Confirm prefix behavior.,KAN-18
+R09,M2,Contacts,Inferred,"Persist valid edits, preserve identity and discard cancelled changes.",Edit and Description support updating an existing record.,KAN-20
+R10,M2,Contacts,Inferred,"Accept formatted email, flag malformed addresses and retain the selected primary email.",Email offers multiple rows and a primary star.,KAN-22
+R11,M2,Contacts,Inferred,Keep name components separate and persist address fields.,Separate First Name and Last Name inputs share a required Name label. First-only behavior is provisional.,KAN-24
+R12,M2,Contacts,Inferred,Allow account reassignment and retain valid calendar birthdays only.,Accounts picker and Birthday date control appear on Contact.,KAN-26
+R13,M3,Leads,Inferred,"Save a valid name, reject blank names and discard cancelled drafts.",Name is marked required. Trimming and accepted characters need confirmation.,KAN-28
+R14,M3,Leads,Inferred,"List search returns matches, excludes nonmatches and can be reset.",The module offers a searchable record list. Confirm prefix behavior.,KAN-30
+R15,M3,Leads,Inferred,"Persist valid edits, preserve identity and discard cancelled changes.",Edit and Description support updating an existing record.,KAN-32
+R16,M3,Leads,Inferred,"Accept formatted email, flag malformed addresses and retain the selected primary email.",Email offers multiple rows and a primary star.,KAN-34
+R17,M3,Leads,Inferred,Keep name components separate and persist address fields.,Separate First Name and Last Name inputs share a required Name label. First-only behavior is provisional.,KAN-36
+R18,M3,Leads,Inferred,"Retain source, status, role and business details and reject nonnumeric estimates.",Lead-specific qualification fields appear on Create.,KAN-38
+R19,M4,Opportunities,Inferred,"Save a valid name, reject blank names and discard cancelled drafts.",Name is marked required. Trimming and accepted characters need confirmation.,KAN-43
+R20,M4,Opportunities,Inferred,"List search returns matches, excludes nonmatches and can be reset.",The module offers a searchable record list. Confirm prefix behavior.,KAN-45
+R21,M4,Opportunities,Inferred,"Persist valid edits, preserve identity and discard cancelled changes.",Edit and Description support updating an existing record.,KAN-47
+R22,M4,Opportunities,Inferred,Require a numeric amount and valid close date and preserve currency.,Amount and Close Date are marked required.,KAN-49
+R23,M4,Opportunities,Inferred,Retain stage transitions and restrict probability to 0 through 100 percent.,Stage and Probability % appear together. Check if stage controls probability.,KAN-51
+R24,M4,Opportunities,Inferred,Allow separate links to an account and a contact.,Account and Contacts pickers are present.,KAN-53
+R25,M5,Tasks,Inferred,"Save a valid name, reject blank names and discard cancelled drafts.",Name is marked required. Trimming and accepted characters need confirmation.,KAN-41
+R26,M5,Tasks,Inferred,"List search returns matches, excludes nonmatches and can be reset.",The module offers a searchable record list. Confirm prefix behavior.,KAN-56
+R27,M5,Tasks,Inferred,"Persist valid edits, preserve identity and discard cancelled changes.",Edit and Description support updating an existing record.,KAN-58
+R28,M5,Tasks,Inferred,Require an assigned user and persist status changes.,Assigned User has a required marker and Status defaults to Not Started.,KAN-60
+R29,M5,Tasks,Inferred,Keep valid schedules and prevent impossible dates or reversed intervals.,Date Start and Date Due imply a chronological interval. Verify automatic corrections.,KAN-62
+R30,M5,Tasks,Inferred,Persist task priority separately from the parent link.,Priority and Parent appear on Tasks.,KAN-64
+R31,M6,Cases,Inferred,"Save a valid name, reject blank names and discard cancelled drafts.",Name is marked required. Trimming and accepted characters need confirmation.,KAN-66
+R32,M6,Cases,Inferred,"List search returns matches, excludes nonmatches and can be reset.",The module offers a searchable record list. Confirm prefix behavior.,KAN-68
+R33,M6,Cases,Inferred,"Persist valid edits, preserve identity and discard cancelled changes.",Edit and Description support updating an existing record.,KAN-70
+R34,M6,Cases,Inferred,Store status and priority independently.,Status and Priority offer separate selections.,KAN-72
+R35,M6,Cases,Inferred,"Retain case type, portal flag and attachment changes.","Type, Hidden from Portal and Attachments are shown. Only inspect flag state.",KAN-74
+R36,M6,Cases,Inferred,Allow independent account and contact links on support cases.,Account and Contacts are separate selectors.,KAN-76
